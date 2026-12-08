@@ -49,7 +49,6 @@ window.PORTFOLIO_DATA = {
     period: "04/2022 – 05/2026",
     location: "Hyderabad, India",
     cgpa: "7.9",
-    capstone: "Sign Language Converter",
     moocs: [
       "Introduction to Java Enterprise Edition (EE)",
       "Exploratory Data Analysis for Machine Learning",
