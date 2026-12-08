@@ -21,7 +21,7 @@ window.PORTFOLIO_DATA = {
       "Detail-oriented Computer Science and Engineering student specializing in data structures, algorithms, and software engineering. Skilled in Java, Python, SQL, and C, with a strong foundation in object-oriented programming and web development. Combines analytical skills with effective communication to contribute to team projects and deliver innovative solutions.",
     highlights: [
       { value: "7.9", label: "B.Tech CGPA" },
-      { value: "5", label: "Projects" },
+      { value: "6", label: "Projects" },
       { value: "11", label: "Certifications" },
       { value: "5", label: "Technical MOOCs" }
     ]
@@ -100,6 +100,24 @@ window.PORTFOLIO_DATA = {
   ],
 
   projects: [
+    {
+      id: "minisql-database",
+      title: "MiniSQL — Relational Database Engine in Java",
+      duration: "Personal Project",
+      category: "Systems",
+      repoUrl: "https://github.com/TanayM75/minisql",
+      tech: ["Java 21", "B+Tree", "WAL", "SQL Parser", "ACID Transactions"],
+      summary:
+        "Embedded, disk-backed relational SQL database built from scratch in pure Java 21 with 4 KB paged storage, B+Tree indexes, CRC32 WAL crash recovery, and an interactive REPL.",
+      details:
+        "Engineered a zero-dependency, disk-backed relational SQL database from scratch in pure Java 21. Implements a 4 KB fixed-page FileChannel storage engine with LRU buffer pool and free-page reuse, a multi-level B+Tree supporting primary and secondary indexes, CRC32-checksummed Write-Ahead Logging (WAL) with committed-only redo and torn-write crash recovery, a hand-written SQL lexer, recursive-descent parser, and execution engine supporting JOINs, GROUP BY/HAVING aggregates, EXPLAIN plans, and ACID transactions — verified by 28 unit, crash-recovery, and concurrency tests.",
+      highlights: [
+        "Built a 4 KB paged disk storage engine with LRU buffer pool, free-page reuse, atomic O_NOFOLLOW/0600 file creation, and B+Tree byte-balanced splits.",
+        "Implemented CRC32-checksummed WAL crash recovery with committed-only redo, torn-tail truncation, savepoint statement atomicity, and ACID BEGIN/COMMIT/ROLLBACK.",
+        "Wrote a full SQL lexer, depth-capped recursive-descent parser, and query engine supporting INNER/LEFT JOIN, GROUP BY/HAVING, aggregates, secondary indexes, and EXPLAIN.",
+        "Verified with 28/28 passing tests (1,200-key B+Tree splits, crash recovery, 8-thread concurrency, and security/DoS bounds) and zero compiler warnings."
+      ]
+    },
     {
       id: "jredis-java-redis",
       title: "JRedis — Redis Server in Java",
