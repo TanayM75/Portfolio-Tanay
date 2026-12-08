@@ -21,7 +21,7 @@ window.PORTFOLIO_DATA = {
       "Detail-oriented Computer Science and Engineering student specializing in data structures, algorithms, and software engineering. Skilled in Java, Python, SQL, and C, with a strong foundation in object-oriented programming and web development. Combines analytical skills with effective communication to contribute to team projects and deliver innovative solutions.",
     highlights: [
       { value: "7.9", label: "B.Tech CGPA" },
-      { value: "4", label: "Academic Projects" },
+      { value: "5", label: "Projects" },
       { value: "11", label: "Certifications" },
       { value: "5", label: "Technical MOOCs" }
     ]
@@ -100,6 +100,24 @@ window.PORTFOLIO_DATA = {
   ],
 
   projects: [
+    {
+      id: "jredis-java-redis",
+      title: "JRedis — Redis Server in Java",
+      duration: "Personal Project",
+      category: "Systems",
+      repoUrl: "https://github.com/TanayM75/java-redis",
+      tech: ["Java 21", "Virtual Threads", "RESP2", "TCP Sockets", "AOF Persistence"],
+      summary:
+        "Zero-dependency, RESP2-compatible in-memory Redis server in pure Java 21 with multi-client virtual threads, TTL expiration, and AOF crash recovery.",
+      details:
+        "Built a multi-client, RESP2-compatible in-memory Redis server from scratch in pure Java 21 with zero external dependencies. Implements a hardened streaming RESP2 and inline protocol parser, a thread-safe storage engine supporting Strings, Lists, Hashes, Sets, and lazy/active TTL expiration, atomic Append-Only File (AOF) persistence with truncated-tail crash recovery, and a Java 21 virtual-thread TCP server supporting pipelining and connection limits — verified by 33 unit, concurrency, and TCP integration tests.",
+      highlights: [
+        "Implemented a streaming RESP2 & inline protocol parser/encoder with chunked reads, cumulative frame budgets, and DoS protections.",
+        "Built a thread-safe store supporting 44 Redis commands across Strings, Keys/TTL, Lists, Hashes, and Sets with strict WRONGTYPE enforcement.",
+        "Added atomic AOF persistence with startup replay, truncated trailing-frame recovery, and POSIX 0600 file permissions.",
+        "Engineered a Java 21 virtual-thread TCP server supporting pipelining, connection caps, and 33/33 passing unit & concurrent stress tests."
+      ]
+    },
     {
       id: "sign-language-converter",
       title: "Sign Language Converter",

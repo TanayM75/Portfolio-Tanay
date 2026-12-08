@@ -585,6 +585,20 @@
           ["View details", createIcon("arrow-right")]
         );
 
+        var repoLink = proj.repoUrl
+          ? el("a", {
+              className: "card-link",
+              href: proj.repoUrl,
+              target: "_blank",
+              rel: "noopener noreferrer",
+              "aria-label": "View " + proj.title + " source code on GitHub",
+              text: "GitHub",
+              onClick: function (event) {
+                event.stopPropagation();
+              }
+            })
+          : null;
+
         var card = el(
           "article",
           {
@@ -610,7 +624,7 @@
                     return el("li", { className: "tag", text: tech });
                   })
                 ),
-                detailBtn
+                el("div", { className: "hero-actions" }, [repoLink, detailBtn])
               ]
             )
           ]
@@ -932,6 +946,20 @@
               return el("li", { text: h });
             })
           )
+        ])
+      );
+    }
+
+    if (project.repoUrl) {
+      bodyMount.appendChild(
+        el("div", { className: "hero-actions" }, [
+          el("a", {
+            className: "btn btn-primary",
+            href: project.repoUrl,
+            target: "_blank",
+            rel: "noopener noreferrer",
+            text: "View Source on GitHub"
+          })
         ])
       );
     }
