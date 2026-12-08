@@ -1,2 +1,3 @@
-# TanayM75.github.io
-Personal portfolio website for Mateti Venkat Tanay
+# Mateti Venkat Tanay — Portfolio
+
+Live site: https://tanaym75.github.io/

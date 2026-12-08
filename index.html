@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mateti Venkat Tanay — Computer Science &amp; Software Engineering</title>
+    <meta
+      name="description"
+      content="Portfolio of Mateti Venkat Tanay — Computer Science &amp; Engineering student specializing in software engineering, full-stack web development, database systems, and applied computer vision."
+    />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23090c12'/%3E%3Cpath d='M8 9h16v3.5h-6.2V23h-3.6V12.5H8V9z' fill='%232dd4bf'/%3E%3C/svg%3E"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <header class="site-header" id="top">
+      <div class="container nav-inner">
+        <a class="brand" href="#hero" aria-label="Mateti Venkat Tanay — Back to top">
+          Tanay Mateti
+        </a>
+
+        <nav aria-label="Primary navigation">
+          <ul class="nav-links" id="desktop-nav">
+            <li><a class="nav-link" href="#about" data-section="about">About</a></li>
+            <li><a class="nav-link" href="#projects" data-section="projects">Projects</a></li>
+            <li><a class="nav-link" href="#experience" data-section="experience">Experience</a></li>
+            <li><a class="nav-link" href="#education" data-section="education">Education</a></li>
+            <li><a class="nav-link" href="#skills" data-section="skills">Skills</a></li>
+            <li>
+              <a class="nav-link" href="#certifications" data-section="certifications">
+                Certifications
+              </a>
+            </li>
+            <li><a class="nav-link" href="#contact" data-section="contact">Contact</a></li>
+          </ul>
+        </nav>
+
+        <div class="nav-actions">
+          <button
+            type="button"
+            class="icon-btn"
+            id="print-btn"
+            data-print-trigger="true"
+            aria-label="Print resume"
+            title="Print resume"
+          >
+            <svg
+              width="18"
+              height="18"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <polyline points="6 9 6 2 18 2 18 9"></polyline>
+              <path
+                d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"
+              ></path>
+              <rect x="6" y="14" width="12" height="8"></rect>
+            </svg>
+          </button>
+
+          <button
+            type="button"
+            class="icon-btn"
+            id="theme-toggle"
+            aria-label="Switch to light theme"
+            aria-pressed="false"
+            title="Toggle color theme"
+          >
+            <svg
+              width="18"
+              height="18"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <circle cx="12" cy="12" r="5"></circle>
+              <line x1="12" y1="1" x2="12" y2="3"></line>
+              <line x1="12" y1="21" x2="12" y2="23"></line>
+              <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+              <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+              <line x1="1" y1="12" x2="3" y2="12"></line>
+              <line x1="21" y1="12" x2="23" y2="12"></line>
+              <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+              <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+            </svg>
+          </button>
+
+          <button
+            type="button"
+            class="icon-btn menu-toggle"
+            id="menu-toggle"
+            aria-label="Open navigation menu"
+            aria-expanded="false"
+            aria-controls="mobile-drawer"
+          >
+            <svg
+              width="18"
+              height="18"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <line x1="3" y1="6" x2="21" y2="6"></line>
+              <line x1="3" y1="12" x2="21" y2="12"></line>
+              <line x1="3" y1="18" x2="21" y2="18"></line>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <nav class="mobile-drawer" id="mobile-drawer" aria-label="Mobile navigation" aria-hidden="true">
+      <a class="nav-link" href="#about" data-section="about">About</a>
+      <a class="nav-link" href="#projects" data-section="projects">Projects</a>
+      <a class="nav-link" href="#experience" data-section="experience">Experience</a>
+      <a class="nav-link" href="#education" data-section="education">Education</a>
+      <a class="nav-link" href="#skills" data-section="skills">Skills</a>
+      <a class="nav-link" href="#certifications" data-section="certifications">Certifications</a>
+      <a class="nav-link" href="#contact" data-section="contact">Contact</a>
+    </nav>
+
+    <main id="main-content">
+      <section class="hero" id="hero" aria-labelledby="hero-heading">
+        <div class="container" id="hero-content"></div>
+      </section>
+
+      <section class="section" id="about" aria-labelledby="about-heading">
+        <div class="container reveal">
+          <div class="section-header">
+            <span class="section-eyebrow">01 / About</span>
+            <h2 class="section-title" id="about-heading">Profile Summary</h2>
+            <p class="section-subtitle">
+              Computer Science foundations paired with practical full-stack, database, and computer
+              vision engineering.
+            </p>
+          </div>
+          <div class="about-card" id="about-content"></div>
+        </div>
+      </section>
+
+      <section class="section" id="projects" aria-labelledby="projects-heading">
+        <div class="container reveal">
+          <div class="section-header">
+            <span class="section-eyebrow">02 / Projects</span>
+            <h2 class="section-title" id="projects-heading">Key Academic Projects</h2>
+            <p class="section-subtitle">
+              Filter by domain or select any project to explore implementation details and
+              outcomes.
+            </p>
+          </div>
+          <div
+            class="filter-bar"
+            id="project-filters"
+            role="group"
+            aria-label="Filter projects by category"
+          ></div>
+          <div class="projects-grid" id="projects-grid"></div>
+        </div>
+      </section>
+
+      <section class="section" id="experience" aria-labelledby="experience-heading">
+        <div class="container reveal">
+          <div class="section-header">
+            <span class="section-eyebrow">03 / Experience</span>
+            <h2 class="section-title" id="experience-heading">Professional Experience</h2>
+            <p class="section-subtitle">
+              Hands-on startup operations, digital content strategy, recruiting analytics, and
+              industry reporting.
+            </p>
+          </div>
+          <ol class="timeline" id="experience-timeline"></ol>
+        </div>
+      </section>
+
+      <section class="section" id="education" aria-labelledby="education-heading">
+        <div class="container reveal">
+          <div class="section-header">
+            <span class="section-eyebrow">04 / Education</span>
+            <h2 class="section-title" id="education-heading">Education &amp; Coursework</h2>
+            <p class="section-subtitle">
+              Undergraduate Computer Science degree alongside focused Java Enterprise, Spring, and
+              machine learning coursework.
+            </p>
+          </div>
+          <div class="edu-grid" id="education-content"></div>
+        </div>
+      </section>
+
+      <section class="section" id="skills" aria-labelledby="skills-heading">
+        <div class="container reveal">
+          <div class="section-header">
+            <span class="section-eyebrow">05 / Skills</span>
+            <h2 class="section-title" id="skills-heading">Technical Skills</h2>
+            <p class="section-subtitle">
+              Core languages, backend frameworks, databases, computer vision libraries, and
+              workflow tooling.
+            </p>
+          </div>
+          <div class="skills-grid" id="skills-grid"></div>
+        </div>
+      </section>
+
+      <section class="section" id="certifications" aria-labelledby="certifications-heading">
+        <div class="container reveal">
+          <div class="section-header">
+            <span class="section-eyebrow">06 / Certifications</span>
+            <h2 class="section-title" id="certifications-heading">Certifications</h2>
+            <p class="section-subtitle">
+              Verified credentials across cloud computing, automation, networking, deep learning,
+              and product tooling.
+            </p>
+          </div>
+          <div
+            class="filter-bar"
+            id="cert-filters"
+            role="tablist"
+            aria-label="Filter certifications by category"
+          ></div>
+          <div class="certs-grid" id="certs-grid" role="tabpanel"></div>
+        </div>
+      </section>
+
+      <section class="section" id="contact" aria-labelledby="contact-heading">
+        <div class="container reveal">
+          <div class="section-header">
+            <span class="section-eyebrow">07 / Contact</span>
+            <h2 class="section-title" id="contact-heading">Get in Touch</h2>
+            <p class="section-subtitle">
+              Available for software engineering and full-stack opportunities. Reach out directly
+              or copy contact details in one click.
+            </p>
+          </div>
+          <div class="contact-card" id="contact-card"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container" id="footer-content">
+        <p id="footer-copy">Mateti Venkat Tanay · Hyderabad, India</p>
+        <a href="#hero" class="mono">Back to top &uarr;</a>
+      </div>
+    </footer>
+
+    <div
+      class="modal-backdrop"
+      id="project-modal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="modal-title"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog" role="document">
+        <div class="modal-header">
+          <div class="stack-sm">
+            <div class="project-meta" id="modal-meta"></div>
+            <h3 class="project-title" id="modal-title"></h3>
+          </div>
+          <button
+            type="button"
+            class="modal-close"
+            id="modal-close"
+            aria-label="Close project details"
+          >
+            <svg
+              width="18"
+              height="18"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <line x1="18" y1="6" x2="6" y2="18"></line>
+              <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+          </button>
+        </div>
+        <div class="modal-body" id="modal-body"></div>
+      </div>
+    </div>
+
+    <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+
+    <script src="data/portfolio.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
